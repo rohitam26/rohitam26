@@ -293,7 +293,7 @@ class Rohita:
 <!-- PROJECTS:START -->
 | Repository | Description | Primary Language |
 | :--- | :--- | :--- |
-| [**mobility-demand-modeling-system**](https://github.com/rohitam26/mobility-demand-modeling-system) | An explainable bike-share demand forecasting system using time-series ML, rolling 24-hour predictions, SHAP explanations, uncertainty estimation, and an interactive Streamlit dashboard. | Python |
+| [**bikeshare-demand-planner**](https://github.com/rohitam26/bikeshare-demand-planner) | An explainable bike-share demand forecasting system using time-series ML, rolling 24-hour predictions, SHAP explanations, uncertainty estimation, and an interactive Streamlit dashboard. | Python |
 | [**evidence-grounded-document-intelligence**](https://github.com/rohitam26/evidence-grounded-document-intelligence) | An AI-powered document intelligence platform combining OCR, hybrid RAG, evidence-grounded LLM responses, structured extraction, autonomous agents and MCP tools. | Python, TypeScript |
 | [**adaptive-learning-predictive-intelligence**](https://github.com/rohitam26/adaptive-learning-predictive-intelligence) | An intelligent education platform combining machine learning, deep learning, graph-based recommendations and predictive analytics to personalise learning experiences and identify academic risk. | Python, TypeScript |
 | [**siddha-ai**](https://github.com/rohitam26/siddha-ai) | An ML-powered Siddha observation analysis platform combining computer vision, explainable AI, and a FastAPI backend. | Python, JavaScript |
