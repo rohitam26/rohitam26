@@ -293,6 +293,7 @@ class Rohita:
 <!-- PROJECTS:START -->
 | Repository | Description | Primary Language |
 | :--- | :--- | :--- |
+| [**bike-share-demand-forecasting**](https://github.com/rohitam26/bike-share-demand-forecasting) | Implementations, coursework exercises, and practical projects for bike share demand forecasting in Python. | Python |
 | [**bikeshare-demand-planner**](https://github.com/rohitam26/bikeshare-demand-planner) | An explainable bike-share demand forecasting system using time-series ML, rolling 24-hour predictions, SHAP explanations, uncertainty estimation, and an interactive Streamlit dashboard. | Python |
 | [**evidence-grounded-document-intelligence**](https://github.com/rohitam26/evidence-grounded-document-intelligence) | An AI-powered document intelligence platform combining OCR, hybrid RAG, evidence-grounded LLM responses, structured extraction, autonomous agents and MCP tools. | Python, TypeScript |
 | [**adaptive-learning-predictive-intelligence**](https://github.com/rohitam26/adaptive-learning-predictive-intelligence) | An intelligent education platform combining machine learning, deep learning, graph-based recommendations and predictive analytics to personalise learning experiences and identify academic risk. | Python, TypeScript |
@@ -300,7 +301,6 @@ class Rohita:
 | [**UC-05_automation-workload**](https://github.com/rohitam26/UC-05_automation-workload) | Automation workload estimation and preview engine with rule validation and idempotent execution. | TypeScript, Python |
 | [**YatraSaathi**](https://github.com/rohitam26/YatraSaathi) | Location-aware journey companion with multi-stop GPS tracking, proximity arrival alarms, and safety check-ins. | Dart |
 | [**Geh-reDir**](https://github.com/rohitam26/Geh-reDir) | Twogether (GehöreDir) — An elegant, aesthetic shared space web application for couples featuring shared expenses, savings, joint calendar, to-dos, and life goals. | HTML |
-| [**stockguard**](https://github.com/rohitam26/stockguard) | Distributed inventory reservation and checkout reliability engine with atomic conditional allocations and saga orchestration. | Python |
 <!-- PROJECTS:END -->
 
 ---
