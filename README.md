@@ -293,6 +293,7 @@ class Rohita:
 <!-- PROJECTS:START -->
 | Repository | Description | Primary Language |
 | :--- | :--- | :--- |
+| [**rohita-muthu-portfolio**](https://github.com/rohitam26/rohita-muthu-portfolio) | Interactive AI & ML developer portfolio built with React and Vite, showcasing machine learning projects, backend engineering, and immersive frontend experiences. | JavaScript, CSS |
 | [**siddha-ai**](https://github.com/rohitam26/siddha-ai) | An ML-powered Siddha observation analysis platform combining computer vision, explainable AI, and a FastAPI backend. | JavaScript, Python |
 | [**guvi**](https://github.com/rohitam26/guvi) | Implementations, coursework exercises, and practical projects for guvi in Python. | Python |
 | [**YatraSaathi**](https://github.com/rohitam26/YatraSaathi) | Location-aware journey companion with multi-stop GPS tracking, proximity arrival alarms, and safety check-ins. | Dart |
@@ -300,7 +301,6 @@ class Rohita:
 | [**bikeshare-demand-planner**](https://github.com/rohitam26/bikeshare-demand-planner) | An explainable bike-share demand forecasting system using time-series ML, rolling 24-hour predictions, SHAP explanations, uncertainty estimation, and an interactive Streamlit dashboard. | Python |
 | [**evidence-grounded-document-intelligence**](https://github.com/rohitam26/evidence-grounded-document-intelligence) | An AI-powered document intelligence platform combining OCR, hybrid RAG, evidence-grounded LLM responses, structured extraction, autonomous agents and MCP tools. | Python, TypeScript |
 | [**adaptive-learning-predictive-intelligence**](https://github.com/rohitam26/adaptive-learning-predictive-intelligence) | An intelligent education platform combining machine learning, deep learning, graph-based recommendations and predictive analytics to personalise learning experiences and identify academic risk. | Python, TypeScript |
-| [**UC-05_automation-workload**](https://github.com/rohitam26/UC-05_automation-workload) | Automation workload estimation and preview engine with rule validation and idempotent execution. | TypeScript, Python |
 <!-- PROJECTS:END -->
 
 ---
