@@ -293,14 +293,14 @@ class Rohita:
 <!-- PROJECTS:START -->
 | Repository | Description | Primary Language |
 | :--- | :--- | :--- |
-| [**rohita-muthu-portfolio**](https://github.com/rohitam26/rohita-muthu-portfolio) | Interactive AI & ML developer portfolio built with React and Vite, showcasing machine learning projects, backend engineering, and immersive frontend experiences. | JavaScript, CSS |
-| [**siddha-ai**](https://github.com/rohitam26/siddha-ai) | An ML-powered Siddha observation analysis platform combining computer vision, explainable AI, and a FastAPI backend. | JavaScript, Python |
-| [**guvi**](https://github.com/rohitam26/guvi) | Implementations, coursework exercises, and practical projects for guvi in Python. | Python |
-| [**YatraSaathi**](https://github.com/rohitam26/YatraSaathi) | Location-aware journey companion with multi-stop GPS tracking, proximity arrival alarms, and safety check-ins. | Dart |
-| [**bike-share-demand-forecasting**](https://github.com/rohitam26/bike-share-demand-forecasting) | Implementations, coursework exercises, and practical projects for bike share demand forecasting in Python. | Python |
-| [**bikeshare-demand-planner**](https://github.com/rohitam26/bikeshare-demand-planner) | An explainable bike-share demand forecasting system using time-series ML, rolling 24-hour predictions, SHAP explanations, uncertainty estimation, and an interactive Streamlit dashboard. | Python |
-| [**evidence-grounded-document-intelligence**](https://github.com/rohitam26/evidence-grounded-document-intelligence) | An AI-powered document intelligence platform combining OCR, hybrid RAG, evidence-grounded LLM responses, structured extraction, autonomous agents and MCP tools. | Python, TypeScript |
-| [**adaptive-learning-predictive-intelligence**](https://github.com/rohitam26/adaptive-learning-predictive-intelligence) | An intelligent education platform combining machine learning, deep learning, graph-based recommendations and predictive analytics to personalise learning experiences and identify academic risk. | Python, TypeScript |
+| [**Web-Technology-and-Mobile-Applications-Laboratory**](https://github.com/rohitam26/Web-Technology-and-Mobile-Applications-Laboratory) | Client-side web interfaces, Java servlets, Android mobile components, and interactive web application experiments. | HTML, CSS |
+| [**Operating-Systems-Laboratory**](https://github.com/rohitam26/Operating-Systems-Laboratory) | System programming, process scheduling, inter-process communication, and memory virtualization laboratory implementations in C. | C, Shell |
+| [**Object-Oriented-Programming-with-Java-Laboratory**](https://github.com/rohitam26/Object-Oriented-Programming-with-Java-Laboratory) | Core object-oriented programming principles, modern Java collections, exception handling, and JDBC database applications. | Java |
+| [**Foundations-of-Machine-Learning-Laboratory**](https://github.com/rohitam26/Foundations-of-Machine-Learning-Laboratory) | Supervised and unsupervised learning algorithms, regression models, ensemble classifiers, and dimensionality reduction in Python. | Python |
+| [**Computer-Networks-Laboratory**](https://github.com/rohitam26/Computer-Networks-Laboratory) | Socket programming, packet sniffing, network routing protocols, and diagnostic networking experiments across layers. | Python, C |
+| [**Principles-Of-Artificial-Intelligence-Laboratory**](https://github.com/rohitam26/Principles-Of-Artificial-Intelligence-Laboratory) | Classical AI algorithms covering heuristic search, constraint satisfaction, game trees, fuzzy logic, and Prolog. | Python, Prolog |
+| [**Python-Programming-Laboratory**](https://github.com/rohitam26/Python-Programming-Laboratory) | Core syntax, data structures, recursion, file operations, and vectorized numerical computing using Python. | Python |
+| [**Database-Management-Systems-Laboratory**](https://github.com/rohitam26/Database-Management-Systems-Laboratory) | Relational schema design, complex SQL queries, PL/SQL procedures, triggers, and MongoDB NoSQL database operations. | SQL, PL/SQL |
 <!-- PROJECTS:END -->
 
 ---
