@@ -1,0 +1,93 @@
+
+    <svg
+        width="400"
+        height="200"
+        viewBox="0 0 420 200"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="areaGradBase" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.45" />
+    <stop offset="50%" stop-color="#581c87" stop-opacity="0.2" />
+    <stop offset="100%" stop-color="#0d1117" stop-opacity="0.0" />
+  </linearGradient>
+
+  <linearGradient id="auroraGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.55">
+      <animate attributeName="stop-color" values="#bf91f3;#38bdf8;#34d399;#f472b6;#bf91f3" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="stop-opacity" values="0.35;0.7;0.35" dur="3s" repeatCount="indefinite" />
+    </stop>
+    <stop offset="50%" stop-color="#581c87" stop-opacity="0.25">
+      <animate attributeName="stop-color" values="#581c87;#1e3a8a;#065f46;#831843;#581c87" dur="8s" repeatCount="indefinite" />
+    </stop>
+    <stop offset="100%" stop-color="#0d1117" stop-opacity="0.0" />
+  </linearGradient>
+
+  <linearGradient id="radarBeamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.25" />
+    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+  </linearGradient>
+
+  <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="3.5" result="blur" />
+    <feMerge>
+      <feMergeNode in="blur" />
+      <feMergeNode in="SourceGraphic" />
+    </feMerge>
+  </filter>
+</defs>
+        <style>
+                svg {
+                    font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif;
+                }
+        
+    .ct-series-a .ct-area {
+      fill: url(#areaGradBase) !important;
+    }
+    .ct-series-a .ct-line {
+      stroke: #bf91f3 !important;
+      stroke-width: 3.5px !important;
+      filter: drop-shadow(0 0 5px rgba(191, 145, 243, 0.8)) !important;
+      stroke-linecap: round !important;
+      stroke-linejoin: round !important;
+    }
+    .ct-series-a .ct-point {
+      stroke: #38bdae !important;
+      fill: #ffffff !important;
+      filter: drop-shadow(0 0 4px #38bdae) !important;
+    }
+    
+</style>
+        <rect xmlns="http://www.w3.org/2000/svg" data-testid="card_bg" id="cardBg" x="0.5"
+        y="0.5" rx="4.5" height="100%" stroke="#E4E2E2" fill-opacity="1" width="100%"
+        fill="#44475a" stroke-opacity="1"/>
+        <text x="20" y="100" fill="#bd93f9">Can't fetch any contribution. Please check your username 😬</text>
+    <g>
+  <!-- Peak 1 Star Sparkle (Day 21 - Max Peak) -->
+  <g transform="translate(90, 68)">
+    <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="#ffd700" filter="drop-shadow(0 0 8px #ffd700)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" />
+    </path>
+    <circle r="2" fill="#ffffff" />
+  </g>
+
+  <!-- Peak 2 Star Sparkle (Day 15 - Second Peak) -->
+  <g transform="translate(938, 155)">
+    <path d="M 0 -8 L 2 -2 L 8 0 L 2 2 L 0 8 L -2 2 L -8 0 L -2 -2 Z" fill="#38bdf8" filter="drop-shadow(0 0 6px #38bdf8)">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.8s" repeatCount="indefinite" />
+    </path>
+    <circle r="1.5" fill="#ffffff" />
+  </g>
+
+  <!-- Peak 3 Star Sparkle (Day 25 - Third Peak at x=231, y=245) -->
+  <g transform="translate(231.33, 230)">
+    <path d="M 0 -6 L 1.5 -1.5 L 6 0 L 1.5 1.5 L 0 6 L -1.5 1.5 L -6 0 L -1.5 -1.5 Z" fill="#c084fc" filter="drop-shadow(0 0 5px #c084fc)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" repeatCount="indefinite" />
+    </path>
+  </g>
+</g>
+</svg>
